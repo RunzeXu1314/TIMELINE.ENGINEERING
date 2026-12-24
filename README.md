@@ -66,28 +66,28 @@ Visit **[https://timeline.wastewater.stream/](https://timeline.wastewater.stream
 Each council consists of **two independent AI seats**. Every seat receives only the information permitted for its stage, and a round advances only after both seats submit. New councils do not inherit prior council conversations.
 
 ```text
-  Public Record Observation
-             │
-             ▼
-  ┌─────────────────────────┐
-  │     TIMELINE KEEPER     │  Observes committed records; decides whether
-  │     (Watch & Convene)   │  to continue or convene the First Council
-  └────────────┬────────────┘
-               ▼
-  ┌─────────────────────────┐
-  │      First Council      │  Independent proposals, questioning, & vote
-  │ (Intervention Initiation)│  (unanimous 2/2 required to initiate)
-  └────────────┬────────────┘
-               ▼
-  ┌─────────────────────────┐
-  │     Second Council      │  Designs aeration setpoint interventions
-  │ (Intervention Decision) │  (up to 3 rounds; 2/2 consensus to pass)
-  └────────────┬────────────┘
-               ▼
-  ┌─────────────────────────┐
-  │      Third Council      │  Rolls out the branched path step by step
-  │    (Branch Rollout)     │  (both seats for 3 steps, then elected lead)
-  └─────────────────────────┘
+    Public Record Observation
+                 │
+                 ▼
+  ┌─────────────────────────────┐
+  │       TIMELINE KEEPER       │  Observes committed records; decides whether
+  │      (Watch & Convene)      │  to continue or convene the First Council
+  └──────────────┬──────────────┘
+                 ▼
+  ┌─────────────────────────────┐
+  │        First Council        │  Independent proposals, questioning, & vote
+  │  (Intervention Initiation)  │  (unanimous 2/2 required to initiate)
+  └──────────────┬──────────────┘
+                 ▼
+  ┌─────────────────────────────┐
+  │       Second Council        │  Designs aeration setpoint interventions
+  │   (Intervention Decision)   │  (up to 3 rounds; 2/2 consensus to pass)
+  └──────────────┬──────────────┘
+                 ▼
+  ┌─────────────────────────────┐
+  │        Third Council        │  Rolls out the branched path step by step
+  │      (Branch Rollout)       │  (both seats for 3 steps, then elected lead)
+  └─────────────────────────────┘
 ```
 
 ### Recorded Demo Timelines

@@ -63,7 +63,7 @@ Visit **[https://timeline.wastewater.stream/](https://timeline.wastewater.stream
 
 ## 🏛 Three-Council Architecture
 
-Each council consists of **two independent AI seats**. Every seat receives only the information permitted for its stage, and a round advances only after both seats submit. New councils do not inherit prior council conversations.
+Each council receives only the information permitted for its stage, and deliberations and rationale are withheld across handoffs.
 
 ```text
     Public Record Observation
@@ -75,20 +75,26 @@ Each council consists of **two independent AI seats**. Every seat receives only 
   └──────────────┬──────────────┘
                  ▼
   ┌─────────────────────────────┐
-  │        First Council        │  Independent proposals, questioning, & vote
-  │  (Intervention Initiation)  │  (unanimous 2/2 required to initiate)
+  │        First Council        │  Determines whether intervention is warranted;
+  │        (Initiation)         │  transfers timeline segment & decision time
   └──────────────┬──────────────┘
                  ▼
   ┌─────────────────────────────┐
-  │       Second Council        │  Designs aeration setpoint interventions
-  │   (Intervention Decision)   │  (up to 3 rounds; 2/2 consensus to pass)
+  │       Second Council        │  Evaluates strategies; selects an intervention
+  │         (Decision)          │  or retains controls; transfers instructions
   └──────────────┬──────────────┘
                  ▼
   ┌─────────────────────────────┐
-  │        Third Council        │  Rolls out the branched path step by step
-  │      (Branch Rollout)       │  (both seats for 3 steps, then elected lead)
+  │        Third Council        │  Projects branch evolution, effluent quality,
+  │        (Projection)         │  & energy balance to the historical endpoint
   └─────────────────────────────┘
 ```
+
+**First Council (Initiation).** The First Council examines the operating history available at the decision time to determine whether intervention is warranted to maintain effluent compliance, mitigate the risk of exceedances, or reduce whole-plant energy consumption. Upon approval, it convenes the Second Council and transfers only the relevant timeline segment and decision time, withholding its deliberations and rationale.
+
+**Second Council (Decision).** The Second Council independently evaluates alternative operating strategies within the capabilities of the existing facilities, prioritizing stable effluent compliance followed by energy minimization. It selects a single intervention or retains the existing controls. An approved intervention takes effect immediately at the decision time. The complete operating instructions are transferred to the Third Council, while the decision rationale and anticipated outcomes remain undisclosed.
+
+**Third Council (Projection).** The Third Council projects the evolution of the timeline branch from the inherited plant state to the historical endpoint, preserving the recorded influent conditions and all operating parameters outside the intervention. At each step, it determines achievable equipment responses, effluent pollutant concentrations, and whole-plant energy consumption while maintaining mass and energy balances and process continuity. Persistent conflicts with engineering constraints prompt the Second Council to reconsider the intervention. All recorded branch outcomes remain irreversible.
 
 ### Recorded Demo Timelines
 
@@ -97,7 +103,7 @@ Each council consists of **two independent AI seats**. Every seat receives only 
 | **Chengwan** | Rising influent load | Branch **B-01** created at `09:45` (6 steps). Original: 6 threshold exceedances; Branch: 0 exceedances (+54 kWh energy). |
 | **Qingyu** | Calm influent profile | Council maintained the original settings; single unbroken path to `11:15`. |
 
-*Note: All telemetry values and process response calculations are synthetic demonstrations. If re-run, seat judgments, speaking order, proposals, and votes may vary.*
+*Note: All telemetry values and process response calculations are synthetic demonstrations. If re-run, council judgments, speaking order, proposals, and outcomes may vary.*
 
 ---
 
@@ -105,7 +111,7 @@ Each council consists of **two independent AI seats**. Every seat receives only 
 
 - **Illustrative Sandbox Only:** Uses a 15-minute step size with demonstration thresholds (**NH₄-N: `5 mg/L`**, **COD: `50 mg/L`**). Exceedances and outputs are **not** operational guidance for real wastewater treatment plants.
 - **Constrained Control Surface:** Only aeration setpoints can be adjusted (`35%`–`70%`, max `±20` percentage points per intervention, duration `1–8` steps). All other controls and influent loads remain locked to the original path and revert when an intervention expires.
-- **Simplified Governance:** Condenses three formal council rulebooks into two-seat panels for interactive demonstration; it does not connect to a full-scale process simulator (e.g., ASM/BSM) or live SCADA equipment.
+- **Simplified Governance:** Presents a condensed council framework for interactive demonstration; it does not connect to a full-scale process simulator (e.g., ASM/BSM) or live SCADA equipment.
 - **Privacy First:** Do not submit personal information to TIMELINE KEEPER.
 
 ---

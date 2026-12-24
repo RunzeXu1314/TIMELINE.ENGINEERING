@@ -96,6 +96,16 @@ Each council receives only the information permitted for its stage, and delibera
 
 **Third Council (Projection).** The Third Council projects the evolution of the timeline branch from the inherited plant state to the historical endpoint, preserving the recorded influent conditions and all operating parameters outside the intervention. At each step, it determines achievable equipment responses, effluent pollutant concentrations, and whole-plant energy consumption while maintaining mass and energy balances and process continuity. Persistent conflicts with engineering constraints prompt the Second Council to reconsider the intervention. All recorded branch outcomes remain irreversible.
 
+### Council Rules Documents
+
+The finalized council rules (December 18, 2026) are archived in [`./council-rules/`](./council-rules/) in both English and Chinese:
+
+| Council | Role | English PDF | Chinese PDF |
+| :--- | :--- | :---: | :---: |
+| **First Council** | Initiation of Timeline Intervention | [`First-Council-Rules-EN.pdf`](./council-rules/First-Council-Rules-EN.pdf) | [`First-Council-Rules-ZH.pdf`](./council-rules/First-Council-Rules-ZH.pdf) |
+| **Second Council** | Timeline Intervention Decisions | [`Second-Council-Rules-EN.pdf`](./council-rules/Second-Council-Rules-EN.pdf) | [`Second-Council-Rules-ZH.pdf`](./council-rules/Second-Council-Rules-ZH.pdf) |
+| **Third Council** | Timeline Branch Projection | [`Third-Council-Rules-EN.pdf`](./council-rules/Third-Council-Rules-EN.pdf) | [`Third-Council-Rules-ZH.pdf`](./council-rules/Third-Council-Rules-ZH.pdf) |
+
 ### Recorded Demo Timelines
 
 | Timeline | Scenario | Outcome |
